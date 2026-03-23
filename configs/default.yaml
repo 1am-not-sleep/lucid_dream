@@ -1,0 +1,43 @@
+proxy_linker: GGGGS
+
+motif_scan:
+  mono_min_len: 4
+  mono_max_len: 8
+  mono_min_basic: 4
+  bipartite_cluster1_min_basic: 2
+  bipartite_cluster2_min_basic: 3
+  bipartite_linker_min: 8
+  bipartite_linker_max: 12
+  patch_min_len: 6
+  patch_max_len: 12
+  patch_min_basic: 4
+  py_upstream_min: 2
+  py_upstream_max: 5
+
+weights:
+  local:
+    motif_strength: 0.45
+    terminal_bonus: 0.15
+    disorder_support: 0.15
+    composition_support: 0.05
+    disulfide_penalty: 0.15
+    hydrophobic_penalty: 0.03
+    sticker_overlap_penalty: 0.02
+  aggregate:
+    best_real_chain: 0.35
+    second_real_chain: 0.15
+    proxy_support: 0.10
+    consistency: 0.15
+    exposure_global: 0.15
+    engineering: 0.10
+
+thresholds:
+  keep: 0.75
+  redesign: 0.45
+
+distance_rules:
+  disulfide_overlap: 0
+  disulfide_near_high: 3
+  disulfide_near_mid: 8
+  terminal_good: 5
+  terminal_ok: 10

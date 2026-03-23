@@ -33,6 +33,14 @@ For each design, the pipeline:
 
 ---
 
+
+## Quick Start for Collaborators
+
+### Clone
+```bash
+git clone https://github.com/1am-not-sleep/lucid_dream.git
+cd lucid_dream
+```
 ## Install
 
 ```bash
@@ -40,6 +48,8 @@ python -m venv .venv
 source .venv/bin/activate
 pip install -e .[dev]
 ```
+
+---
 
 ## Input format
 
